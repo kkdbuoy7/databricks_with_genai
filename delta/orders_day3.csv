@@ -1,0 +1,6 @@
+order_id,customer,city,product,amount,status,order_date
+101,Ravi,Hyderabad,Laptop,55000,Delivered,2026-12-28
+104,Lakshmi,Vijayawada,Tablet,22000,Delivered,2026-12-28
+111,Priya,Rajahmundry,Mobile,16000,Placed,2026-12-30
+112,Naresh,Hyderabad,Speaker,3500,Placed,2026-12-30
+113,Swathi,Kakinada,Laptop,58000,Placed,2026-12-30
